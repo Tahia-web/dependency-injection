@@ -10,6 +10,10 @@ public class DiApplication {
 	public static void main(String[] args) {
 
 		 ApplicationContext container=SpringApplication.run(DiApplication.class, args);
+		StudentsController controller =
+				container.getBean(StudentsController.class);
+
+		controller.showstudents();
 	}
 
 }
